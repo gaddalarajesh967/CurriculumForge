@@ -266,13 +266,12 @@ App URL: `http://localhost:5173`
 - **Frontend**:
   ```powershell
   cd frontend
-  npm run test
   npm run build
   ```
 
 ---
 
-## Cloud Deployment (Render + Vercel)
+## Cloud Deployment (Render+Vercel)
 
 1. **Backend (Render Web Service)**:
    - Root Directory: `backend` | Build: `pip install -r requirements.txt` | Start: `uvicorn app.main:app --host 0.0.0.0 --port $PORT`
